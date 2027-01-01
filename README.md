@@ -4,12 +4,12 @@ A structured data foundation for photoacoustic AI: standardized PAdata, a unifie
 
 ## Dataset access and citation
 
-The [representative sample subset on Zenodo](https://doi.org/10.5281/zenodo.23496053) contains 45.28 GB of data and is licensed under CC BY 4.0. The [Google Drive dataset](https://drive.google.com/drive/folders/1zBrduTKe5gnsNmlOfsDCgB9y5JTp5x3b) remains available.
+Both the [full date-organized PACTHub dataset on Google Drive](https://drive.google.com/drive/folders/1zBrduTKe5gnsNmlOfsDCgB9y5JTp5x3b) (1,464 curated acquisition groups, 99,810 exposures, ~953 GB) and the [representative sample subset on Zenodo](https://doi.org/10.5281/zenodo.23496053) (45.28 GB) are licensed under [**CC BY 4.0**](DATA_LICENSE) (`https://creativecommons.org/licenses/by/4.0/`). All public repository code, website sources, and the reconstruction workflow package are licensed under the [**MIT License**](LICENSE).
 
 **If you use this dataset, please cite both the data record and the dataset paper.**
 
 1. Xiao, Z. (2026). *PACTHub* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23496053 — [BibTeX](assets/citations/pacthub-dataset.bib).
-2. **Dataset paper — arXiv forthcoming.** Its link and citation will be added when published.
+2. Xiao, Z., Wang, X., Huang, H., Meng, F., Zhou, X., Gao, X., Xiao, Y., & Shi, J. (2026). *PACTHub: a large-scale structured experimental dataset for three-dimensional photoacoustic computed tomography*. arXiv:2611.18689. https://doi.org/10.48550/arXiv.2611.18689 — [BibTeX](assets/citations/pacthub-paper.bib).
 
 The bilingual resource section shows both citation slots. Metadata lives in `data/site-config.json` under `dataset_citations`. To publish the paper entry, set `paper.status` to `published` and fill `paper.title`, `paper.url` and `paper.citation`; optionally set `paper.bibtex_file`. The frontend then displays the linked paper and copy action in the reserved slot.
 
@@ -17,9 +17,15 @@ The homepage foregrounds the structured dataset. Section 04 keeps three compact,
 
 Rebuild the data with `python scripts/build_parameter_explorer.py`. `data/parameter-explorer.json` records the source hash; the site validator checks complete object equality against that source.
 
+## Licensing
+
+- **Code & Website (`LICENSE`):** [MIT License](LICENSE) (SPDX: `MIT`), covering this repository, the standalone `reconstruction/` workflow package (`v1.4.1`, [`reconstruction/LICENSE`](reconstruction/LICENSE)), and accompanying evaluation scripts. The internal BP program used to produce historical reference volumes is confidential and is not distributed.
+- **Full Dataset & Supplemental Data (`DATA_LICENSE`):** [Creative Commons Attribution 4.0 International (CC BY 4.0)](DATA_LICENSE) (SPDX: `CC-BY-4.0`), covering the full Google Drive archive (`1,464` curated acquisition groups / `99,810` exposures / `952,990,156,504` bytes), the Zenodo representative subset (`10.5281/zenodo.23496053`), website visual previews, and article supplemental source data.
+- **Third-Party Assets:** Reused 3D-PanoPACT v3 numerical volumes (`10.6084/m9.figshare.28443374.v3`) are attributed under CC BY 4.0; the locally hosted Inter font is licensed under SIL OFL 1.1 (`assets/fonts/OFL-Inter.txt`).
+
 ## Reconstruction code and website
 
-The [data-processing workflow](reconstruction/README.md) connects **PAdata → preprocessing → FOV selection → sound-speed selection → reconstruction** using each acquisition's `sample_metadata.json` and `reconstruction_parameters.json`. The public package supplies interfaces, processing, pseudocode and MB; the default BP is the [public literature UBP](reconstruction/PUBLIC_BP.md). **The actual internal BP program is confidential and is not distributed.** [Download the source-only package](assets/downloads/pacthub-workflow-v1.4.0.zip) or read the [Chinese parameter guide](reconstruction/README_CN.md).
+The [data-processing workflow](reconstruction/README.md) connects **PAdata → preprocessing → FOV selection → sound-speed selection → reconstruction** using each acquisition's `sample_metadata.json` and `reconstruction_parameters.json`. The public package supplies interfaces, processing, pseudocode and MB; the default BP is the [public literature UBP](reconstruction/PUBLIC_BP.md). **The actual internal BP program is confidential and is not distributed.** [Download the source-only package](assets/downloads/pacthub-workflow-v1.4.1.zip) or read the [Chinese parameter guide](reconstruction/README_CN.md).
 
 | Location | Purpose |
 |---|---|

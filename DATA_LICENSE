@@ -1,0 +1,84 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+SPDX-License-Identifier: CC-BY-4.0
+Canonical Legal Code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Copyright (c) 2026 PACTHub Authors (Zhibo Xiao, Fan Meng, Hao Huang, Xuran Zhou,
+Siya Sun, Xiali Gao, Yang Xiao, Xuanhao Wang, and Junhui Shi)
+
+================================================================================
+1. SCOPE OF DATA LICENSE
+================================================================================
+
+This license covers the PACTHub experimental photoacoustic computed tomography
+(PACT) dataset and accompanying data artifacts, including:
+
+  1. The full date-organized PACTHub dataset distributed via Google Drive:
+     https://drive.google.com/drive/folders/1zBrduTKe5gnsNmlOfsDCgB9y5JTp5x3b
+     (curated release: 1,464 acquisition groups, 99,810 PA exposures,
+     952,990,156,504 bytes, 1,315 archived GT20 reference volumes, 1,525 native
+     XY MIP previews, detector calibration files, sample_metadata.json, and
+     reconstruction_parameters.json).
+  2. The representative PACTHub sample subset archived on Zenodo:
+     https://doi.org/10.5281/zenodo.23496053 (45.28 GB).
+  3. Accompanying article supplemental source data, metadata inventories,
+     grouping/split manifests, benchmark tables, and website visual previews
+     published through https://pacthub.net/ and https://github.com/ZhiboXiao/PACTHub.
+
+================================================================================
+2. SEPARATE CODE LICENSE AND THIRD-PARTY NOTICES
+================================================================================
+
+  - Software & Code: All public source code, reconstruction workflow scripts,
+    CUDA operators in the public MB backend, evaluation scripts, and website
+    code in https://github.com/ZhiboXiao/PACTHub are separately licensed under
+    the MIT License (see LICENSE and reconstruction/LICENSE).
+  - Confidential In-House BP Core: The internal backprojection executable used
+    to produce historical reference volumes is confidential and is NOT
+    distributed under either license; only its algorithmic pseudocode and public
+    literature UBP reference implementation are provided.
+  - Third-Party Datasets & Assets:
+      * Three showcase specimen volumes derived from the official 3D-PanoPACT v3
+        release (https://doi.org/10.6084/m9.figshare.28443374.v3; Wang et al.,
+        Nature Communications 16, 10077, 2025) are attributed to their authors
+        under CC BY 4.0.
+      * The Inter typeface hosted in assets/fonts/ is licensed under the SIL
+        Open Font License 1.1 (see assets/fonts/OFL-Inter.txt).
+
+================================================================================
+3. GRANT OF RIGHTS (CC BY 4.0 SUMMARY)
+================================================================================
+
+Under the Creative Commons Attribution 4.0 International Public License
+(https://creativecommons.org/licenses/by/4.0/legalcode), you are free to:
+
+  - Share: copy and redistribute the material in any medium or format for any
+    purpose, even commercially.
+  - Adapt: remix, transform, and build upon the material for any purpose, even
+    commercially.
+
+Under the following terms:
+
+  - Attribution: You must give appropriate credit, provide a link to the
+    license (https://creativecommons.org/licenses/by/4.0/), and indicate if
+    changes were made. You may do so in any reasonable manner, but not in any
+    way that suggests the licensor endorses you or your use.
+  - No additional restrictions: You may not apply legal terms or technological
+    measures that legally restrict others from doing anything the license
+    permits.
+
+No warranties are given. The full legally binding terms are governed by the
+Creative Commons Attribution 4.0 International Public License available at:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+================================================================================
+4. RECOMMENDED ATTRIBUTION / CITATION
+================================================================================
+
+When using the PACTHub dataset (in whole or in part), please cite:
+
+  1. Xiao, Z. (2026). PACTHub [Data set]. Zenodo.
+     https://doi.org/10.5281/zenodo.23496053
+  2. Xiao, Z., Wang, X., Huang, H., Meng, F., Zhou, X., Gao, X., Xiao, Y., &
+     Shi, J. (2026). PACTHub: a large-scale structured experimental dataset for
+     three-dimensional photoacoustic computed tomography. arXiv:2611.18689.
+     https://doi.org/10.48550/arXiv.2611.18689

@@ -1563,8 +1563,8 @@
     "en": "Read dataset paper"
   },
   "cite.license": {
-    "zh": "Zenodo 样本集采用 CC BY 4.0；其他资源的许可见各自发布页面。",
-    "en": "The Zenodo subset is licensed under CC BY 4.0. Other resources carry the terms stated on their release pages."
+    "zh": "PACTHub 完整数据集（Google Drive 与 Zenodo）采用 CC BY 4.0 许可；仓库与重建代码采用 MIT 许可。",
+    "en": "Full PACTHub dataset (Google Drive & Zenodo) is licensed under CC BY 4.0; repository and reconstruction code are licensed under the MIT License."
   },
   "params.representative": {
     "zh": "代表字段 · 可点击展开",

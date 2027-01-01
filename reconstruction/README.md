@@ -75,7 +75,7 @@ python -m unittest discover -s tests -v
 
 The 27 local tests cover analytical UBP, CPU/CUDA agreement, PAdata/JSON replay, geometry, MB input preparation and optional callback routing. Details are in `validation_report.json`.
 
-The published metadata audit covers 1,469 acquisitions: 1,327 parameter records pass the interface checks and 142 retain their recorded unresolved status. This entry point reconstructs individual acquisition positions. Full-scan fusion requires explicit inter-position trajectories and fusion settings. Current reconstruction profiles use a single effective sound speed.
+The curated release inventory covers **1,464 acquisitions** (after excluding five verified duplicate waveform copies totaling 675 frames from the earlier 1,469-record audit): **1,322** acquisition groups have enabled reconstruction profiles passing interface checks and **142** retain their recorded unresolved/pending status (all 1,464 groups include PA signal files and both JSON files, while profile enablement is tracked separately from file presence; 1,315 groups have archived GT20 reference volumes). This entry point reconstructs individual acquisition positions. Full-scan fusion requires explicit inter-position trajectories and fusion settings. Current reconstruction profiles use a single effective sound speed.
 
 ## Website and code maintenance
 
@@ -89,3 +89,8 @@ python scripts/package_reconstruction.py --check
 ```
 
 The package script includes workflow source, the MB CUDA kernel, documentation, examples and interface tests. It rejects BP numerical cores. It records source hashes and excludes generated reconstructions, environments and RF data. Run the CPU tests and package check locally before uploading changes.
+
+## License
+
+- **Code:** All files in this reconstruction package are licensed under the **MIT License** (see [`LICENSE`](LICENSE) and the repository root [`../LICENSE`](../LICENSE)). The confidential internal BP program used for historical comparison volumes is not distributed.
+- **Dataset:** The full PACTHub dataset (Google Drive collection and Zenodo representative subset) and accompanying supplemental data are licensed under **CC BY 4.0** (see [`../DATA_LICENSE`](../DATA_LICENSE)).

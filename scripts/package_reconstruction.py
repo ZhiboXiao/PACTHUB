@@ -7,7 +7,7 @@ PACKAGE = ROOT / 'reconstruction'
 
 def build(check=False):
     files = [PACKAGE / name for name in [
-        'reconstruct.py', 'pyproject.toml', 'requirements.txt', 'README.md',
+        'LICENSE', 'reconstruct.py', 'pyproject.toml', 'requirements.txt', 'README.md',
         'README_CN.md', 'BP_INTERFACE.md', 'PUBLIC_BP.md', 'PUBLIC_BP_SOURCES.md', 'BP_REFERENCES.bib', 'PIPELINE_PSEUDOCODE.md', 'validation_report.json',
     ]]
     for folder in ['pa_pipeline', 'tests', 'examples']:

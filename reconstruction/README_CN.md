@@ -137,7 +137,7 @@ python reconstruct.py run profiles/mouse --methods mb --out runs/MB --device 0
 
 ## 8. 当前数据覆盖和需要补充的内容
 
-本地公开包审计包含 1,469 个采集：WXH 840、MF 468、HH 146、StarNet 10、20261014 连续采集 5。**1,327 个采集的现有参数通过接口结构检查；142 个仍保留原发布文件的暂缓重建状态。** 程序不会用其他样本的声速或几何填补它们。
+经剔除早期 1,469 条审计记录中 5 组已核实的重复波形副本（共 675 帧）后，当前整理发布的 PACTHub 清单包含 **1,464 个采集组**（99,810 次曝光）：其中 **1,322 个采集组的重建配置通过接口结构检查并处于启用状态，142 个仍保留原发布文件的暂缓/未决状态**（全部 1,464 组均包含 PA 信号文件及两份 JSON，配置完整可执行状态与文件存在性分开记录；1,315 组配有历史 GT20 参考体）。 程序不会用其他样本的声速或几何填补它们。
 
 扫描数据在公开包中按采集位置分别发布；当前入口对每个位置执行同一 BP／MB 流程。全扫描拼接需要所有位置的位移、顺序与融合窗。这些内容应内嵌到同一个 `reconstruction_parameters.json` 的 `scan` 区段；仅有某一位置的两份 JSON 时，不从时间编号猜测轨迹。
 
@@ -148,3 +148,8 @@ python reconstruct.py run profiles/mouse --methods mb --out runs/MB --device 0
 3. **142 个暂缓采集**：补齐原参数缺项并解除其对应的 hold，才能纳入可运行样本。
 
 本地验证覆盖公开 UBP 的解析球体、插值、权重、CPU/CUDA 一致性，以及 PAdata/JSON、几何、MB 输入与公开 UBP 回放；见 `validation_report.json`。完整分辨率由每个采集的 `grid` 原参数决定。
+
+## 9. 许可协议
+
+- **代码许可：** 本重建流程包及仓库代码采用 **MIT License**（见 [`LICENSE`](LICENSE) 与仓库根目录 [`../LICENSE`](../LICENSE)）。用于生成历史对照体的内部 BP 核心程序属保密内容，不对外分发。
+- **数据集许可：** PACTHub 完整数据集（Google Drive 完整归档与 Zenodo 代表性子集）及配套补充源数据采用 **CC BY 4.0**（见 [`../DATA_LICENSE`](../DATA_LICENSE)）。

@@ -1,8 +1,8 @@
 {
   "site_title": "PACTHub",
   "demo_mode": false,
-  "release_version": null,
-  "license": null,
+  "release_version": "v1.4.1",
+  "license": "CC BY 4.0 (Data) / MIT (Code)",
   "citation": null,
   "doi": null,
   "downloads": [
@@ -38,7 +38,7 @@
       },
       "url": "https://drive.google.com/drive/folders/1zBrduTKe5gnsNmlOfsDCgB9y5JTp5x3b",
       "version": null,
-      "size_label": null,
+      "size_label": "~953 GB (1,464 groups) · CC BY 4.0",
       "sha256": null,
       "action_label": {
         "zh": "打开 Google Drive",
