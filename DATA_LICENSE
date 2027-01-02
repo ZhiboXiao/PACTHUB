@@ -14,9 +14,9 @@ This license covers the PACTHub experimental photoacoustic computed tomography
 
   1. The full date-organized PACTHub dataset distributed via Google Drive:
      https://drive.google.com/drive/folders/1zBrduTKe5gnsNmlOfsDCgB9y5JTp5x3b
-     (curated release: 1,464 acquisition groups, 99,810 PA exposures,
-     952,990,156,504 bytes, 1,315 archived GT20 reference volumes, 1,525 native
-     XY MIP previews, detector calibration files, sample_metadata.json, and
+     (current selection of 1,336 acquisition groups and 90,210 PA exposures,
+     906,064,125,115 bytes of data and calibration files, 1,314 archived GT20
+     reference volumes, 1,524 native XY MIP previews, sample_metadata.json, and
      reconstruction_parameters.json).
   2. The representative PACTHub sample subset archived on Zenodo:
      https://doi.org/10.5281/zenodo.23496053 (45.28 GB).

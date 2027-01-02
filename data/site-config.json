@@ -1,7 +1,7 @@
 {
   "site_title": "PACTHub",
   "demo_mode": false,
-  "release_version": "v1.4.1",
+  "release_version": "v1.4.2",
   "license": "CC BY 4.0 (Data) / MIT (Code)",
   "citation": null,
   "doi": null,
@@ -33,12 +33,15 @@
         "en": "Dataset · Google Drive"
       },
       "description": {
-        "zh": "标准化的三维光声成像数据、样本索引与发布说明。",
-        "en": "Standardized 3D photoacoustic imaging data, sample index and release notes."
+        "zh": "包含光声信号、重建参数和参考结果。当前清单已排除 2026 年 4 月 22 日的采集记录。",
+        "en": "PA signals, reconstruction parameters and reference results. The current selection excludes acquisitions from 22 April 2026."
       },
       "url": "https://drive.google.com/drive/folders/1zBrduTKe5gnsNmlOfsDCgB9y5JTp5x3b",
       "version": null,
-      "size_label": "~953 GB (1,464 groups) · CC BY 4.0",
+      "size_label": {
+        "zh": "906.06 GB · 1,336 个采集组 · CC BY 4.0",
+        "en": "906.06 GB · 1,336 groups · CC BY 4.0"
+      },
       "sha256": null,
       "action_label": {
         "zh": "打开 Google Drive",
@@ -116,10 +119,33 @@
     }
   },
   "dataset_scale": {
-    "samples": 1464,
-    "exposures": 99810,
-    "as_of": "2026-10-27",
+    "samples": 1336,
+    "exposures": 90210,
+    "as_of": "2027-01-02",
     "counting_unit": "Acquisition groups before scan stitching; exposures are PA frames.",
-    "confirmed_duplicate_copies_excluded": 5
+    "confirmed_duplicate_copies_excluded": 5,
+    "base_inventory_as_of": "2026-10-27",
+    "curation_id": "PACTHub-R1-1336",
+    "excluded_acquisition_dates": [
+      "2026-04-22"
+    ],
+    "acquisition_days": 46,
+    "data_files": 11914,
+    "data_bytes": 906064125115,
+    "groups_by_category": {
+      "animal": 1228,
+      "phantom": 97,
+      "human": 11
+    },
+    "exposures_by_category": {
+      "animal": 83130,
+      "phantom": 6080,
+      "human": 1000
+    },
+    "profiles_enabled": 1322,
+    "profiles_pending": 14,
+    "gt20_volumes": 1314,
+    "xy_mips": 1524,
+    "scan_reference_mips": 210
   }
 }

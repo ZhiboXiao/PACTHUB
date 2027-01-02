@@ -97,7 +97,22 @@ for kind in ['movie','poster']:
  assert hashlib.sha256((R/calibration[kind]).read_bytes()).hexdigest()==calibration[kind+'_sha256']
 assert calibration['captions'][0]['start']==0 and calibration['captions'][-1]['end']==32
 assert all(a['end']==b['start'] for a,b in zip(calibration['captions'],calibration['captions'][1:]))
-assert [r['id'] for r in load('data/site-config.json')['downloads']]==['zenodo','full']
+site=load('data/site-config.json')
+assert [r['id'] for r in site['downloads']]==['zenodo','full']
+scale=site['dataset_scale']
+assert sum(scale['groups_by_category'].values())==scale['samples']
+assert sum(scale['exposures_by_category'].values())==scale['exposures']
+assert scale['profiles_enabled']+scale['profiles_pending']==scale['samples']
+assert scale['gt20_volumes']+scale['scan_reference_mips']==scale['xy_mips']
+homepage=(R/'index.html').read_text(encoding='utf-8')
+for key in ('samples','exposures'):
+ assert f'id="hero-{key}-count">{scale[key]:,}</dd>' in homepage, key
+for label in site['downloads'][1]['size_label'].values():
+ assert f"{scale['samples']:,}" in label and f"{scale['data_bytes']/1e9:.2f} GB" in label
+for doc in ('README.md','DATA_LICENSE','reconstruction/README.md','reconstruction/README_CN.md'):
+ text=(R/doc).read_text(encoding='utf-8')
+ for key in ('samples','exposures','gt20_volumes','xy_mips'):
+  assert f'{scale[key]:,}' in text,(doc,key)
 parameter_example=load('data/parameter-explorer.json')
 parameter_source=load(parameter_example['source'])
 assert hashlib.sha256((R/parameter_example['source']).read_bytes()).hexdigest()==parameter_example['source_sha256']

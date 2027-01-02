@@ -251,8 +251,8 @@
     "en": "Dataset scale and AI foundation"
   },
   "hero.samples": {
-    "zh": "样本",
-    "en": "Samples"
+    "zh": "采集组",
+    "en": "Acquisition groups"
   },
   "hero.exposures": {
     "zh": "曝光",
@@ -463,8 +463,8 @@
     "en": "Dataset"
   },
   "ui.082": {
-    "zh": "标准化的三维光声成像数据与配套索引。",
-    "en": "Standardized 3D photoacoustic imaging data and its accompanying index."
+    "zh": "包含光声信号、重建参数和参考结果。当前清单已排除 2026 年 4 月 22 日的采集记录。",
+    "en": "PA signals, reconstruction parameters and reference results. The current selection excludes acquisitions from 22 April 2026."
   },
   "ui.083": {
     "zh": "资料准备中",

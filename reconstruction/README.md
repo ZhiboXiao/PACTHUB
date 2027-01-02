@@ -75,7 +75,12 @@ python -m unittest discover -s tests -v
 
 The 27 local tests cover analytical UBP, CPU/CUDA agreement, PAdata/JSON replay, geometry, MB input preparation and optional callback routing. Details are in `validation_report.json`.
 
-The curated release inventory covers **1,464 acquisitions** (after excluding five verified duplicate waveform copies totaling 675 frames from the earlier 1,469-record audit): **1,322** acquisition groups have enabled reconstruction profiles passing interface checks and **142** retain their recorded unresolved/pending status (all 1,464 groups include PA signal files and both JSON files, while profile enablement is tracked separately from file presence; 1,315 groups have archived GT20 reference volumes). This entry point reconstructs individual acquisition positions. Full-scan fusion requires explicit inter-position trajectories and fusion settings. Current reconstruction profiles use a single effective sound speed.
+The current selection contains **1,336 acquisition groups** and **90,210 PA exposures** across 46 days. It excludes acquisitions from 22 April 2026. Each group includes the PA signals, `sample_metadata.json` and `reconstruction_parameters.json`.
+
+- **1,322** groups have enabled reconstruction profiles. The other **14** await sound-speed selection. Profile status describes parameter readiness, not the outcome of a reconstruction run.
+- **1,314** groups have archived GT20 reference volumes and **22** lack one. The **1,524** native XY maximum intensity projections comprise 1,314 GT20 previews and 210 additional ScanReference previews.
+
+This entry point reconstructs individual acquisition positions. Full-scan fusion requires explicit inter-position trajectories and fusion settings. Current reconstruction profiles use a single effective sound speed.
 
 ## Website and code maintenance
 

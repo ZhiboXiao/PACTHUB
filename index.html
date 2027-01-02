@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="assets/css/pipeline-films.css?v=20261027-silver">
   <link rel="stylesheet" href="assets/css/data-foundation.css?v=20261027-silver">
   <link rel="stylesheet" href="assets/css/parameter-explorer.css?v=20261027-silver">
-  <script src="assets/js/i18n.js?v=20261121-arxiv" defer></script>
+  <script src="assets/js/i18n.js?v=1.4.2" defer></script>
   <script src="assets/js/dataset-citation.js?v=20261121-arxiv" defer></script>
   <script src="assets/js/parameter-explorer.js?v=20261027-clean-b" defer></script>
   <script src="assets/js/app.js?v=20261104-contact" defer></script>
@@ -51,8 +51,8 @@
           <p class="hero-tagline"><span data-i18n="ui.010">3D photoacoustic data,
 within reach.</span></p>
           <dl class="hero-statistics" aria-label="Dataset scale" data-i18n-aria-label="hero.statistics">
-            <div><dt data-i18n="hero.samples">Samples</dt><dd id="hero-samples-count">1,464</dd></div>
-            <div><dt data-i18n="hero.exposures">Exposures</dt><dd id="hero-exposures-count">99,810</dd></div>
+            <div><dt data-i18n="hero.samples">Acquisition groups</dt><dd id="hero-samples-count">1,336</dd></div>
+            <div><dt data-i18n="hero.exposures">Exposures</dt><dd id="hero-exposures-count">90,210</dd></div>
             <div class="hero-ai"><dt><a href="#pipeline" data-i18n-aria-label="hero.foundationLink"><span data-i18n="hero.foundation">Data foundation</span> <span aria-hidden="true">↗</span></a></dt><dd>AI</dd></div>
           </dl>
         </div>
@@ -110,7 +110,7 @@ within reach.</span></p>
  </div>
 </section>
 <section class="container section-block" id="pipeline" aria-labelledby="pipeline-title"><div class="section-heading pipeline-heading"><div><h2 id="pipeline-title"><span data-i18n="pipeline.title">Structured data.
-A foundation for AI.</span></h2></div><a class="pipeline-github" href="https://github.com/ZhiboXiao/PACTHub/blob/main/assets/downloads/pacthub-workflow-v1.4.1.zip" target="_blank" rel="noopener noreferrer" aria-label="Open the reconstruction download on GitHub" data-i18n-aria-label="film.github">
+A foundation for AI.</span></h2></div><a class="pipeline-github" href="https://github.com/ZhiboXiao/PACTHub/blob/main/assets/downloads/pacthub-workflow-v1.4.2.zip" target="_blank" rel="noopener noreferrer" aria-label="Open the reconstruction download on GitHub" data-i18n-aria-label="film.github">
   <svg viewbox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.3c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.3 1.8 1.3 1 1.9 2.7 1.4 3.4 1.1.1-.8.4-1.4.8-1.7-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.3-3.2-.2-.3-.6-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.3 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.4c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"></path></svg><span class="pipeline-code-copy"><strong data-i18n="github.pipeline">Pipeline code</strong><small data-i18n="github.scope">FOV · Sound speed · BP · MB</small></span><span class="pipeline-code-arrow" aria-hidden="true">↗</span>
 </a></div>
 <div class="workflow-overview compact-workflow"><div class="baseline-grid">
@@ -147,7 +147,7 @@ A foundation for AI.</span></h2></div><a class="pipeline-github" href="https://g
 <a class="text-link pipeline-guide" href="docs/algorithm-guide.html"><span data-i18n="ui.087">Reconstruction guide</span> ↗</a></section>
     <section class="downloads-section section-block" id="downloads" aria-labelledby="downloads-title"><div class="container"><div class="section-heading horizontal"><div><h2 id="downloads-title"><span data-i18n="ui.077">Take the research further.</span></h2></div><p><span data-i18n="ui.078">Download the data and reconstruction code.</span></p></div><div class="download-grid" id="download-grid">
  <article class="download-card"><h3>Representative samples · Zenodo</h3><p>A subset of the dataset, archived with a persistent DOI and a citable data record.</p><div class="download-meta"><span>45.28 GB · CC BY 4.0</span></div><a class="button button-primary" href="https://doi.org/10.5281/zenodo.23496053" target="_blank" rel="noopener noreferrer" data-i18n="resource.zenodo">Open Zenodo ↗</a></article>
- <article class="download-card"><h3>Dataset · Google Drive</h3><p data-i18n="ui.082">Standardized 3D photoacoustic imaging data and its accompanying index.</p><div class="download-meta"><span>~953 GB (1,464 groups) · CC BY 4.0</span></div><a class="button button-primary" href="https://drive.google.com/drive/folders/1zBrduTKe5gnsNmlOfsDCgB9y5JTp5x3b" target="_blank" rel="noopener noreferrer" data-i18n="resource.drive">Open Google Drive ↗</a></article>
+ <article class="download-card"><h3>Dataset · Google Drive</h3><p data-i18n="ui.082">PA signals, reconstruction parameters and reference results. The current selection excludes acquisitions from 22 April 2026.</p><div class="download-meta"><span>906.06 GB · 1,336 groups · CC BY 4.0</span></div><a class="button button-primary" href="https://drive.google.com/drive/folders/1zBrduTKe5gnsNmlOfsDCgB9y5JTp5x3b" target="_blank" rel="noopener noreferrer" data-i18n="resource.drive">Open Google Drive ↗</a></article>
 </div><section class="dataset-citations" id="cite" aria-labelledby="dataset-cite-title">
  <div class="dataset-cite-heading"><div><h3 id="dataset-cite-title" data-i18n="cite.title">Using the dataset? Please cite.</h3></div><p data-i18n="cite.intro">Please cite both the dataset paper and the Zenodo data record.</p></div>
  <div class="dataset-cite-grid">
